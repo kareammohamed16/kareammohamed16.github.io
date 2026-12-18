@@ -1,0 +1,9 @@
+{
+  "name": "kaream-mohamed-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "build": "vite build", "preview": "vite preview --port 4173" },
+  "dependencies": { "react": "^18.3.1", "react-dom": "^18.3.1" },
+  "devDependencies": { "vite": "^5.4.10", "@vitejs/plugin-react": "^4.3.3" }
+}
